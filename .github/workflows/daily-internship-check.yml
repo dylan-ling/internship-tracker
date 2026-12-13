@@ -1,0 +1,47 @@
+name: Daily internship check
+
+on:
+  schedule:
+    # 14:00 UTC = 9am Eastern in winter, 10am in summer. Cron is always UTC.
+    - cron: "0 14 * * *"
+  workflow_dispatch: {}   # run manually from the Actions tab
+
+permissions:
+  contents: write         # commit the updated seen_urls.json baseline
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+
+  check:
+    needs: test           # never run the scraper if its tests fail
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run monitor
+        env:
+          # Optional repo secret: a Discord or Slack incoming webhook URL.
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: python check_internships.py
+
+      # Runs even if the monitor exited non-zero, so sources that did work
+      # still get their baseline saved. The job stays marked as failed.
+      - name: Commit updated baseline + digest
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name  "internship-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add seen_urls.json digest.md
+          git commit -m "internships: $(date -u +%Y-%m-%d)" || echo "no changes"
+          git push
