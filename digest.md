@@ -1,104 +1,110 @@
-# New internship postings: 2026-12-23
+# New internship postings: 2026-12-24
 
-## swe (speedyapply) (19)
-- Element Biosciences · Embedded System Intern · San Diego, CA · 0d
-  https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004
-- AeroVironment · Software Engineering Intern - Underwater Robotics · Pottstown, PA · 1d
-  https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626
-- AeroVironment · Software Engineering Intern · Moorpark, CA · 1d
-  https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620
-- Amentum · Intern - Software Engineer Summer Intern · Huntsville, AL · 1d
-  https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117
-- Bloom Energy · System Test Engineering Software Intern · Fremont, CA · 1d
-  https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946
-- Bosch · Software Engineering Intern - Agentic AI Platform · Sunnyvale, CA · 1d
-  https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true
-- GDIT · Summer 2027 Software Development Internship · Falls Church, VA · 1d
-  https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406
-- Intuitive · Computer Vision Software Engineering Intern · Sunnyvale, CA · 1d
-  https://jobs.smartrecruiters.com/Intuitive/744000168572679-computer-vision-software-engineering-intern?oga=true
-- KLA · Software Engineer Intern · Ann Arbor, MI · 1d
-  https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014
-- Motorola Solutions · Software System Technologist Intern - Summer 2027 Internship · Chicago, IL · 1d
-  https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840
-- Signet Jewelers · Developer Intern · Akron, OH · 1d
-  https://signetjewelers.wd1.myworkdayjobs.com/en-US/signetcorporatecareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731
-- State Street · Software Engineering Intern - Full-time Internship - Jan - June 2027 · Quincy, MA · 7d
-  https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236
-- General Dynamics Mission Systems · Full-Stack Software Engineering Intern - Summer 2027 · Scottsdale, AZ +2 · 13d
-  https://careers-gdms.icims.com/jobs/75970/full-stack-software-engineering-intern%2c-summer-2027/job
-- OCLC · Software Engineer Intern · Dublin, OH · 16d
-  https://oclc.wd1.myworkdayjobs.com/en-US/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989
-- ASML · Internship-Firmware Engineer · San Jose, CA · 22d
-  https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390
-- HP · Software Product Security Intern - HP IQ · San Francisco, CA · 56d
-  https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2
-- Clearwater Analytics · Software Development Intern · Chicago, IL · 113d
-  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187
-- Clearwater Analytics · Software Development Intern · Chicago, IL · 113d
-  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186
-- GPC · Software Developer Intern · Birmingham, AL · 113d
-  https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140
+## swe (speedyapply) (21)
+- Anyware Robotics · Robotics Infrastructure Software Intern · Fremont, CA · 0d
+  https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177
+- Guardant Health · Software AI Intern · Palo Alto, CA · 0d
+  https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1
+- Guardant Health · Software Engineer Intern · Palo Alto, CA · 0d
+  https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1
+- Guardant Health · Software AI Intern · Palo Alto, CA · 0d
+  https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1
+- ZOLL · Software Engineering Intern · Chelmsford, MA · 0d
+  https://zoll.wd5.myworkdayjobs.com/en-US/zollmedicalcorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923
+- Overview Energy · Embedded Systems Intern · Ashburn, VA · 1d
+  https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849
+- VIAVI · Software Engineering Co-Op · Bothell, WA · 1d
+  https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457
+- State Street · Software Engineering Intern - Full-time Internship - Jan - June 2027 · Quincy, MA · 8d
+  https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237
+- General Dynamics Mission Systems · Network Developer Intern · Scottsdale, AZ +2 · 14d
+  https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job
+- ASML · Internship - Software Engineer · San Diego, CA · 23d
+  https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214
+- HP · Software Product Security Intern - HP IQ · San Francisco, CA · 57d
+  https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1
+- Rockwell Automation · Intern - Firmware Engineering · Milwaukee, WI · 69d
+  https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922
+- Aerospace · 2027 Software Tools and Assurance Engineering Grad Intern · El Segundo, CA · 87d
+  https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753
+- Clearwater Analytics · Software Development Intern · Chicago, IL · 114d
+  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12188
+- Clearwater Analytics · Quant Developer Intern · New York City, NY · 114d
+  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12184
+- Clearwater Analytics · Quant Developer Intern · New York City, NY · 114d
+  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12183
+- GPC · Cloud SRE Intern · Birmingham, AL · 114d
+  https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134
+- GPC · Cloud Developer Intern · Birmingham, AL · 114d
+  https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133
+- West Monroe · 2027 Cybersecurity & Cloud and Infrastructure Consulting Intern · Los Angeles, CA · 118d
+  https://westmonroe.com/careers/job-details-students?gh_jid=6167341004
+- West Monroe · 2027 Cybersecurity & Cloud and Infrastructure Consulting Intern · Chicago, IL · 118d
+  https://westmonroe.com/careers/job-details-students?gh_jid=6167315004
+- West Monroe · 2027 Cybersecurity & Cloud and Infrastructure Consulting Intern · New York City, NY · 118d
+  https://westmonroe.com/careers/job-details-students?gh_jid=6167348004
 
-## all (vanshb03) (30)
-- United Educators · Data Engineer Intern · Bethesda, MD · Dec 23
-  https://go.vansh.nyc/287?s=y
-- QuEra Computing · Applied AI Engineer Intern · Boston, MA · Dec 23
-  https://go.vansh.nyc/289?s=y
-- T-Mobile · CyberSecurity Engineer Intern · Atlanta, GA · Dec 22
-  https://go.vansh.nyc/27G?s=y
-- Synopsys · AI Intern · Sunnyvale, CA · Dec 22
-  https://go.vansh.nyc/27T?s=y
-- Robert Bosch LLC · Software Engineering Intern, Agentic AI Platform · Sunnyvale, CA · Dec 22
-  https://go.vansh.nyc/284?s=y
-- Overview Energy · Embedded Systems Intern 🇺🇸 · Ashburn, VA · Dec 22
-  https://go.vansh.nyc/28h?s=y
-- NHA · Data Analytics Intern · Grand Rapids, MI · Dec 22
-  https://go.vansh.nyc/28c?s=y
-- Kontoor Brands · Information Security Intern · Greensboro, NC · Dec 22
-  https://go.vansh.nyc/280?s=y
-- Koniag Cyber · Cybersecurity Intern · Minneapolis, MN · Dec 22
-  https://go.vansh.nyc/28b?s=y
-- General Dynamics Information Technology · Technical Intern 🇺🇸 · Falls Church, VA · Dec 22
-  https://go.vansh.nyc/281?s=y
-- Freeman · Strategic Analytics Intern, TFC · Dallas, TX · Dec 22
-  https://go.vansh.nyc/28f?s=y
-- Entergy · Data Scientist/Engineering Intern 🛂 · United States · Dec 22
-  https://go.vansh.nyc/28g?s=y
-- Element Biosciences · Embedded System Intern · San Diego, CA · Dec 22
-  https://go.vansh.nyc/27N?s=y
-- CYLNDR Studios · Junior Developer Intern · New York, NY · Dec 22
-  https://go.vansh.nyc/27H?s=y
-- WPS · Applications Integration Intern · Boise, ID · Dec 21
-  https://go.vansh.nyc/27L?s=y
-- Western Digital · Information Technology Intern · San Jose, CA · Dec 21
-  https://go.vansh.nyc/27Y?s=y
-- TD Synnex · AI Pioneer Intern · Greenville, SC Gilbert, AZ Clearwater, FL · Dec 21
-  https://go.vansh.nyc/27S?s=y
-- Precision Drilling Corporation · Data Developer Intern · Calgary, Canada · Dec 21
-  https://go.vansh.nyc/27A?s=y
-- Software Engineering Intern · Nisku, Canada · Dec 21
-  https://go.vansh.nyc/27B?s=y
-- Northwell Health · Software Engineer Intern, Urology · Lake Success, NY · Dec 21
-  https://go.vansh.nyc/27X?s=y
-- Medical Mutual of Ohio · IT Intern · Cleveland, OH · Dec 21
-  https://go.vansh.nyc/27Z?s=y
-- Lockheed Martin · AI Factory Apps Intern · Remote United States · Dec 21
-  https://go.vansh.nyc/27C?s=y
-- Leidos · AI/Automation Development Intern, Assessment & Authorization · Remote United States · Dec 21
-  https://go.vansh.nyc/27Q?s=y
-- Illinois Tool Works · Software Development Intern · Remote United States · Dec 21
-  https://go.vansh.nyc/27R?s=y
-- Faith Technologies · Data Engineering Intern · Menasha, WI · Dec 21
-  https://go.vansh.nyc/288?s=y
-- Coherent Corp. · Supply Chain Data Management & APS Readiness Intern · Santa Clara, CA · Dec 21
-  https://go.vansh.nyc/27M?s=y
-- Capstone Research Corporation · Software Engineer Intern · Colorado Springs, CO · Dec 21
-  https://go.vansh.nyc/283?s=y
-- Amentum · Software Engineer Intern 🇺🇸 · Huntsville, AL · Dec 21
-  https://go.vansh.nyc/27E?s=y
-- AeroVironment · Software Engineering Intern, Underwater Robotics 🇺🇸 · Pottstown, PA · Dec 21
-  https://go.vansh.nyc/27D?s=y
-- Amazon · Software Engineer Intern · San Francisco, CA · Dec 08
-  https://go.vansh.nyc/27U?s=y
+## all (vanshb03) (31)
+- Summit Credit Union · Software/Application Engineer Intern · Cottage Grove, WI · Dec 24
+  https://go.vansh.nyc/28O?s=y
+- Data Analyst Intern · Cottage Grove, WI · Dec 24
+  https://go.vansh.nyc/28P?s=y
+- Evolve Technology · Applied Scientist Intern, CV and Sensor Fusion · Waltham, MA · Dec 24
+  https://go.vansh.nyc/28Q?s=y
+- Zions Bancorporation · Software Engineer Intern · Midvale, UT · Dec 23
+  https://go.vansh.nyc/28N?s=y
+- West Monroe · Cybersecurity & Cloud and Infrastructure Consulting Intern · New York, NY · Dec 23
+  https://go.vansh.nyc/28T?s=y
+- Cybersecurity & Cloud and Infrastructure Consulting Intern · Los Angeles, CA · Dec 23
+  https://go.vansh.nyc/28U?s=y
+- Cybersecurity & Cloud and Infrastructure Consulting Intern · Chicago, IL · Dec 23
+  https://go.vansh.nyc/28V?s=y
+- Weave · Data Engineer Intern · Lehi, UT · Dec 23
+  https://go.vansh.nyc/28z?s=y
+- Wavestone · Undergraduate Cybersecurity Intern 🛂 · Pittsburgh, PA · Dec 23
+  https://go.vansh.nyc/28y?s=y
+- Veolia · Manufacturing Software Engineer Intern · Boulder, CO · Dec 23
+  https://go.vansh.nyc/28p?s=y
+- Vallourec · Business Development Data & Analytics Intern · Houston, TX · Dec 23
+  https://go.vansh.nyc/28I?s=y
+- Data Analyst Intern · Houston, TX · Dec 23
+  https://go.vansh.nyc/28A?s=y
+- Port Authority NY NJ · Roadside Tolling and Data Analytics Intern · New York, NY · Dec 23
+  https://go.vansh.nyc/28q?s=y
+- PCL Construction · Student AI Developer Intern · Edmonton, Canada · Dec 23
+  https://go.vansh.nyc/28x?s=y
+- OceanX · Data & AI Intern · New York, NY · Dec 23
+  https://go.vansh.nyc/28G?s=y
+- Koniag Cyber Solutions · Cybersecurity Intern · Grand Rapids, MI · Dec 23
+  https://go.vansh.nyc/28S?s=y
+- Kepler Communications Inc. · Guidance, Navigation and Control GNC Software Intern · Toronto, Canada · Dec 23
+  https://go.vansh.nyc/28w?s=y
+- Cummins · Information Technology Intern · Columbus, IN · Dec 23
+  https://go.vansh.nyc/28R?s=y
+- Cincinnati Financial · Data Science Intern · Fairfield, OH · Dec 23
+  https://go.vansh.nyc/28H?s=y
+- ByteDance · Software Engineer Project Intern, AI Agent Security · San Jose, CA · Dec 23
+  https://go.vansh.nyc/28L?s=y
+- TD Synnex · AI Pioneer Intern · Mississauga, Canada · Dec 22
+  https://go.vansh.nyc/28E?s=y
+- Silna Health · AI Deployment Analyst Intern · New York, NY · Dec 22
+  https://go.vansh.nyc/28J?s=y
+- Neurocrine Biosciences · R&D IT Analyst & Applied AI Intern · San Diego, CA · Dec 22
+  https://go.vansh.nyc/28s?s=y
+- Clinical Solutions Data Engineering Intern · San Diego, CA · Dec 22
+  https://go.vansh.nyc/28t?s=y
+- NetApp · AI Intern · San Jose, CA · Dec 22
+  https://go.vansh.nyc/28i?s=y
+- Lockheed Martin · Cyber Software Engineer Intern 🇺🇸 · Herndon, VA · Dec 22
+  https://go.vansh.nyc/28v?s=y
+- Evolv Technologies · ML Engineer Intern, Edge AI & Model Optimization · Waltham, MA · Dec 22
+  https://go.vansh.nyc/28B?s=y
+- Adobe · GTM AI Engineer Intern · San Jose, CA · Dec 22
+  https://go.vansh.nyc/28D?s=y
+- MACOM · Linear Photonics Software Engineering Intern · Hamilton Township, NJ · Dec 21
+  https://go.vansh.nyc/28r?s=y
+- Faith Technologies · AI Engineer Intern · Menasha, WI · Dec 21
+  https://go.vansh.nyc/28M?s=y
+- Murata · Test Engineering Software Development Intern · United States · Dec 15
+  https://go.vansh.nyc/28o?s=y
 
